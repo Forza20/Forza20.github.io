@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "enough": true,
   "systems": [],
   "locations": [
     {
       "name": "Denmark",
-      "percent": 85.7
+      "percent": 85.8
     },
     {
       "name": "United States",
-      "percent": 11.4
+      "percent": 11.3
     },
     {
       "name": "Switzerland",
@@ -31,11 +31,11 @@
   "sizes": [
     {
       "name": "Phone",
-      "percent": 52.1
+      "percent": 51.8
     },
     {
       "name": "Desktop",
-      "percent": 37.9
+      "percent": 38.3
     },
     {
       "name": "Tablet",
