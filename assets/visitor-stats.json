@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "enough": true,
   "systems": [
     {
       "name": "Windows",
-      "percent": 45.5
+      "percent": 44.6
     },
     {
       "name": "Android",
-      "percent": 33.8
+      "percent": 35.1
     },
     {
       "name": "iOS",
-      "percent": 17.9
+      "percent": 17.6
     },
     {
       "name": "Linux",
@@ -26,11 +26,11 @@
   "locations": [
     {
       "name": "Denmark",
-      "percent": 86.2
+      "percent": 86.5
     },
     {
       "name": "United States",
-      "percent": 11
+      "percent": 10.8
     },
     {
       "name": "Switzerland",
@@ -52,15 +52,15 @@
   "sizes": [
     {
       "name": "Phone",
-      "percent": 51
+      "percent": 52
     },
     {
       "name": "Desktop",
-      "percent": 39.3
+      "percent": 38.5
     },
     {
       "name": "Tablet",
-      "percent": 4.8
+      "percent": 4.7
     },
     {
       "name": "Desktop HD",
