@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "enough": true,
-  "systems": [],
+  "systems": [
+    {
+      "name": "Windows",
+      "percent": 44.6
+    },
+    {
+      "name": "Android",
+      "percent": 35.1
+    },
+    {
+      "name": "iOS",
+      "percent": 17.6
+    },
+    {
+      "name": "Linux",
+      "percent": 1.4
+    },
+    {
+      "name": "macOS",
+      "percent": 1.4
+    }
+  ],
   "locations": [
     {
       "name": "Denmark",
