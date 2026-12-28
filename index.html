@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Peter Bekker | BI &amp; Analytics Consultant</title>
-  <meta name="description" content="Peter Bekker – BI &amp; Analytics Consultant in Copenhagen, working with Power BI, semantic modelling, DAX and data storytelling.">
+  <meta name="description" content="Peter Bekker, BI &amp; Analytics Consultant in Copenhagen. Power BI, DAX and semantic modelling, with Claude used to build faster and check every number.">
   <meta name="author" content="Peter Bekker">
   <meta name="theme-color" content="#0a0b0d">
   <link rel="canonical" href="https://forza20.github.io/">
@@ -15,19 +15,19 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://forza20.github.io/">
   <meta property="og:title" content="Peter Bekker | BI &amp; Analytics Consultant">
-  <meta property="og:description" content="Power BI, semantic modelling, DAX and data storytelling – based in Copenhagen.">
+  <meta property="og:description" content="Power BI, semantic modelling, DAX and data storytelling, based in Copenhagen.">
   <meta property="og:image" content="https://forza20.github.io/assets/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Peter Bekker – BI &amp; Analytics Consultant, Power BI &amp; Data Modelling">
+  <meta property="og:image:alt" content="Peter Bekker, BI &amp; Analytics Consultant, Power BI &amp; Data Modelling">
 
   <!-- Twitter / X card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Peter Bekker | BI &amp; Analytics Consultant">
-  <meta name="twitter:description" content="Power BI, semantic modelling, DAX and data storytelling – based in Copenhagen.">
+  <meta name="twitter:description" content="Power BI, semantic modelling, DAX and data storytelling, based in Copenhagen.">
   <meta name="twitter:image" content="https://forza20.github.io/assets/og-image.png">
-  <meta name="twitter:image:alt" content="Peter Bekker – BI &amp; Analytics Consultant, Power BI &amp; Data Modelling">
+  <meta name="twitter:image:alt" content="Peter Bekker, BI &amp; Analytics Consultant, Power BI &amp; Data Modelling">
 
   <!-- Tells search engines who this page is about -->
   <script type="application/ld+json">
@@ -46,8 +46,6 @@
   </script>
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <script>document.documentElement.classList.add("js");</script>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -56,13 +54,20 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <!-- Icons, used below with <use href="#i-..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm1 .5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15V6a2 2 0 0 1 2-2h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  </svg>
+
   <header class="site-header">
     <nav class="nav container" aria-label="Main">
       <a class="nav__brand" href="#top" aria-label="Back to top">PB</a>
       <ul class="nav__links">
-        <li><a href="#about">About</a></li>
+        <li><a href="#project">Work</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#project">Projects</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -71,493 +76,294 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero container" id="top" aria-labelledby="hero-title">
-      <div class="hero__grid">
-      <img class="hero__photo reveal" src="assets/peter.jpg" width="400" height="500" alt="Portrait of Peter Bekker">
       <div class="hero__text">
-      <a class="status-badge reveal" href="#contact">
-        <span class="status-badge__dot" aria-hidden="true"></span>
-        <span>Open to new roles and freelance projects</span>
-      </a>
-      <p class="hero__eyebrow reveal">Copenhagen, Denmark</p>
-      <h1 class="hero__title reveal" id="hero-title">Peter Bekker</h1>
-      <p class="hero__role reveal">BI &amp; Analytics Consultant <span aria-hidden="true">|</span> Power BI &amp; Data Modelling</p>
-      <p class="hero__tagline reveal">I turn business data into models people trust and reports people actually use.</p>
+        <h1 class="hero__title" id="hero-title">Peter Bekker</h1>
+        <p class="hero__role">BI &amp; Analytics Consultant in Copenhagen</p>
+        <p class="hero__tagline">I turn business data into models people trust and reports people actually use. I build them in Power BI, and I use Claude to do it faster, with checks against the source built in.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contact">Get in touch</a>
+          <div class="cv-choice" role="group" aria-label="Download CV as PDF">
+            <span class="cv-choice__label"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>CV</span>
+            <a href="CV-EN.pdf" download="Peter-Bekker-CV-EN.pdf" data-goatcounter-click="cv-en-top" data-goatcounter-title="CV"><span class="visually-hidden">Download CV in </span>English</a>
+            <a href="CV.pdf" download="Peter-Bekker-CV-DA.pdf" data-goatcounter-click="cv-da-top" data-goatcounter-title="CV"><span class="visually-hidden">Download CV in </span>Danish</a>
+          </div>
+        </div>
+        <p class="hero__status">Open to new roles and freelance projects.</p>
+      </div>
 
-      <!-- ABOUT (in the hero; the nav "About" link points here) -->
-      <div class="about hero__about reveal" id="about" aria-label="About">
-        <p class="about__lead">Does any of this sound familiar?</p>
+      <!-- The profile drawn as a star schema: the photo is the fact table -->
+      <div class="schema">
+        <svg class="schema__lines" viewBox="0 0 520 480" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M178 80H342M178 400H342M260 80V400"/>
+        </svg>
+        <img class="schema__fact" src="assets/peter.jpg" width="400" height="500" alt="Portrait of Peter Bekker">
+        <div class="dim dim--a">
+          <h2 class="dim__name">Experience</h2>
+          <ul><li>10+ years in BI</li><li>Saxo</li><li>YouSee</li><li>NTT DATA</li></ul>
+        </div>
+        <div class="dim dim--b">
+          <h2 class="dim__name">Tools</h2>
+          <ul><li>Power BI</li><li>DAX</li><li>SQL</li><li>Qlik Sense</li></ul>
+        </div>
+        <div class="dim dim--c">
+          <h2 class="dim__name">Business areas</h2>
+          <ul><li>Pricing</li><li>Churn</li><li>Digital self-service</li><li>Health data</li></ul>
+        </div>
+        <div class="dim dim--d">
+          <h2 class="dim__name">Selected work</h2>
+          <ul><li><a href="#dual-diagnosis">Public health report</a></li><li><a href="#pipeline-video">AI for BI</a></li><li><a href="#math-learning">Live pipeline</a></li><li><a href="#more">More projects</a></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section container" id="project" aria-labelledby="project-title">
+      <h2 class="section__title" id="project-title">Selected work</h2>
+
+      <article class="case" id="dual-diagnosis">
+        <header class="case__head">
+          <h3 class="case__name">A public health report for the Danish Health Data Authority</h3>
+          <p class="case__context">Client work as Senior Consultant at Enversion A/S, 2025 to 2026</p>
+        </header>
+        <figure class="shot">
+          <a href="assets/dobbeltdiagnose-report.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="assets/dobbeltdiagnose-report.jpg" width="1544" height="868" decoding="async" loading="lazy"
+                 alt="Front page of the report with previews of the three theme pages: Overview, Treatment and Diagnoses">
+          </a>
+          <figcaption>Front page with the three theme pages. The report is in Danish.</figcaption>
+        </figure>
+        <dl class="case__story">
+          <div><dt>Challenge</dt><dd>Show integrated treatment for people with both a mental illness and a substance use problem, in a report anyone can open.</dd></div>
+          <div><dt>Approach</dt><dd>A Power BI report with three theme pages, split by region, period, sex and age. Counts from 1 to 4 are masked, so small groups are not shown.</dd></div>
+          <div><dt>Result</dt><dd>Published by Sundhedsdatastyrelsen on eSundhed.dk, open to the public without a login.</dd></div>
+        </dl>
+        <div class="case__actions">
+          <a class="btn" href="https://powerbi.esundhed.dk/Reports/powerbi/esundhed_aaben/emner/Behandling_og_pleje/Rusmiddelbehandling/A_BP_R_Dobbeltdiagnosebehandling?rs:embed=true" target="_blank" rel="noopener noreferrer" data-goatcounter-click="esundhed-report" data-goatcounter-title="eSundhed report">Open the live report<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+      </article>
+
+      <article class="case" id="pipeline-video">
+        <header class="case__head">
+          <h3 class="case__name">AI for BI: from messy files to a checked Power BI report</h3>
+          <p class="case__context">Own project, free to download</p>
+        </header>
+        <div class="case__split">
+          <div class="score">
+            <table>
+              <caption>Test run on a deliberately messy retail dataset of 2,000 rows, scored against its answer key</caption>
+              <thead><tr><th scope="col">Check</th><th scope="col">Answer key</th><th scope="col">This run</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Rows after removing duplicates</th><td>1,957</td><td>1,957</td></tr>
+                <tr><th scope="row">Rows that count as revenue</th><td>1,662</td><td>1,662</td></tr>
+                <tr><th scope="row">Revenue</th><td>1,398,445.61</td><td>1,398,445.61</td></tr>
+                <tr><th scope="row">Unique customers</th><td>133</td><td>133</td></tr>
+              </tbody>
+              <tfoot><tr><th scope="row">All numbers compared</th><td>41</td><td>41 equal</td></tr></tfoot>
+            </table>
+            <p class="score__note">It found 7 of the 8 planted error types. The eighth, a data dictionary with wrong descriptions, is outside what the setup reads. <a href="https://github.com/Forza20/pipeline-data-warehouse/blob/main/.claude/skills/pipeline-power-bi/tests/golden/messy-retail-7919/scorecard.md" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-scorecard" data-goatcounter-title="GitHub">Read the full scorecard<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+          </div>
+          <div class="video__frame">
+            <video controls muted playsinline preload="none" poster="assets/pipeline-poster.jpg" width="1920" height="1080" aria-label="20-second explainer of the pipeline">
+              <source src="assets/pipeline-explainer.mp4" type="video/mp4">
+              <p>Your browser can't play this video. <a href="assets/pipeline-explainer.mp4">Download the video</a>.</p>
+            </video>
+          </div>
+        </div>
+        <dl class="case__story">
+          <div><dt>Challenge</dt><dd>AI can build a report in minutes. That is worth little if nobody can prove the numbers are right.</dd></div>
+          <div><dt>Approach</dt><dd>A Claude Code setup that cleans CSV or Excel files, builds a star schema and a dashboard, writes a data catalog and checks the numbers against the source.</dd></div>
+          <div><dt>Result</dt><dd>A Power BI project in about 20 minutes on the demo data, without a database or an account for one. Windows only for now.</dd></div>
+        </dl>
+        <div class="case__actions">
+          <a class="btn" href="https://github.com/Forza20/pipeline-data-warehouse" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-pipeline-data-warehouse" data-goatcounter-title="GitHub">Try it from GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+
+        <div class="toolset" id="claude-skills">
+          <h4 class="toolset__title">More Claude skills I built for Power BI</h4>
+          <p class="toolset__intro">Free to use. measure-analysis-power-bi is written in Danish, the others in English.</p>
+          <ul>
+            <li><a href="https://github.com/Forza20/claude-powerbi-skills/tree/main/skills/measure-analysis-power-bi" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills-measure-analysis-power-bi" data-goatcounter-title="GitHub">measure-analysis-power-bi<span class="visually-hidden"> (opens in a new tab)</span></a> <span>Finds unused DAX measures and anti-patterns.</span></li>
+            <li><a href="https://github.com/Forza20/claude-powerbi-skills/tree/main/skills/pbip-governance" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills-pbip-governance" data-goatcounter-title="GitHub">pbip-governance<span class="visually-hidden"> (opens in a new tab)</span></a> <span>Documents lineage, possible PII columns and RLS.</span></li>
+            <li><a href="https://github.com/Forza20/claude-powerbi-skills/tree/main/.claude/skills/pbip-catalog" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills-pbip-catalog" data-goatcounter-title="GitHub">pbip-catalog<span class="visually-hidden"> (opens in a new tab)</span></a> <span>Writes a data catalog in Excel and a lineage diagram.</span></li>
+            <li><a href="https://github.com/Forza20/claude-powerbi-skills/tree/main/.claude/skills/pbip-layout" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills-pbip-layout" data-goatcounter-title="GitHub">pbip-layout<span class="visually-hidden"> (opens in a new tab)</span></a> <span>Applies a report template and binds it to your measures.</span></li>
+            <li><a href="https://github.com/Forza20/supabase-medallion-powerbi" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-supabase-medallion-powerbi" data-goatcounter-title="GitHub">supabase-medallion-powerbi<span class="visually-hidden"> (opens in a new tab)</span></a> <span>Builds a tested warehouse in Supabase with a Power BI model on top.</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case" id="math-learning">
+        <header class="case__head">
+          <h3 class="case__name">A live data pipeline, from game click to dashboard</h3>
+          <p class="case__context">Own project, running every night</p>
+        </header>
+        <figure class="shot">
+          <a href="https://forza20.github.io/math-learning-analytics/dashboard/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="math-dashboard-image" data-goatcounter-title="Math dashboard">
+            <img src="assets/math-dashboard.jpg" width="1200" height="815" decoding="async" loading="lazy"
+                 alt="Math Learning Analytics dashboard with key figures and charts of correct answers and answer time by topic and level">
+          </a>
+          <figcaption>The dashboard on 28 December 2026, showing simulated players.</figcaption>
+        </figure>
+        <dl class="case__story">
+          <div><dt>Challenge</dt><dd>Own the whole chain from click to KPI, not only the report at the end of it.</dd></div>
+          <div><dt>Approach</dt><dd>A math game for children aged 8 to 12 sends every answer to Postgres. dbt cleans the data, sorts mistakes into error types and builds a star schema.</dd></div>
+          <div><dt>Result</dt><dd>A public dashboard rebuilt every night, with 60 data tests and 8 unit tests in each run. Most players are simulated, and the data says which.</dd></div>
+        </dl>
+        <div class="case__actions">
+          <a class="btn" href="https://forza20.github.io/math-learning-analytics/dashboard/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="math-dashboard" data-goatcounter-title="Math dashboard">Open the dashboard<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="textlink" href="https://forza20.github.io/math-learning-analytics/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="math-game" data-goatcounter-title="Math game">Play the game<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="textlink" href="https://github.com/Forza20/math-learning-analytics" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-math-learning-analytics" data-goatcounter-title="GitHub">Code on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="textlink" id="gameplay-video" href="assets/gameplay.mp4">Watch the gameplay, 20 seconds</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section container" id="experience" aria-labelledby="experience-title">
+      <h2 class="section__title" id="experience-title">Experience</h2>
+      <ol class="jobs">
+        <li class="job">
+          <p class="job__meta"><time datetime="2026-05">May 2026</time> to <time datetime="2026-07">Jul 2026</time></p>
+          <div>
+            <h3 class="job__title">Business Analytics Lead, NTT DATA Business Solutions</h3>
+            <p>Helped clients turn business requirements into Power BI solutions. Main stack: DAX, Power BI and Azure DevOps.</p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__meta"><time datetime="2025-08">Aug 2025</time> to <time datetime="2026-01">Jan 2026</time></p>
+          <div>
+            <h3 class="job__title">Senior Consultant, Enversion A/S</h3>
+            <p>Hired to help the Danish Health Data Authority (Sundhedsdatastyrelsen) build a Power BI dashboard, delivered as the public <a href="#dual-diagnosis">dual diagnosis report</a>.</p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__meta"><time datetime="2020-02">Feb 2020</time> to <time datetime="2025-07">Jul 2025</time></p>
+          <div>
+            <h3 class="job__title">Business Intelligence Analyst, Saxo</h3>
+            <ul>
+              <li>Started as the organisation's only BI resource, providing end-to-end Qlik Sense support and advice across all departments.</li>
+              <li>Analysed pricing strategies and customer behaviour, contributing to higher revenue and better margins.</li>
+              <li>Identified key churn drivers and analysed marketing campaigns with Qlik Sense and Google Analytics.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__meta"><time datetime="2018-03">Mar 2018</time> to <time datetime="2020-01">Jan 2020</time></p>
+          <div>
+            <h3 class="job__title">Senior Digital Business Analyst, YouSee</h3>
+            <ul>
+              <li>Used Adobe Analytics to improve online self-service and reduce the number of customer calls.</li>
+              <li>Built Power BI reports that supported better customer journeys and higher customer satisfaction.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__meta"><time datetime="2014-09">Sep 2014</time> to <time datetime="2018-03">Mar 2018</time></p>
+          <div>
+            <h3 class="job__title">Business Analyst, Netdesign</h3>
+            <p>Helped external clients implement and use Speech Analytics to find patterns in customer interactions and make support workflows more efficient.</p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__meta">2008 to 2014</p>
+          <div>
+            <h3 class="job__title">Earlier roles</h3>
+            <p>Senior Analyst at Telenor, Process Manager at TDC, Process Manager and Process Consultant at YouSee, and Process Consultant at IMPAC.</p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__meta">Education</p>
+          <div>
+            <h3 class="job__title">MSc in Economics and Business Administration</h3>
+            <p>Management, Accounting &amp; Control, Copenhagen Business School, 2008.</p>
+            <p>Certificates: Data Science &amp; Big Data Analytics (EMC, 2015), PRINCE2 Practitioner (2013) and PRINCE2 Foundation (2012).</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <h2 class="section__title" id="about-title">Does any of this sound familiar?</h2>
+      <div class="about">
         <ul class="pain-list">
           <li>Meetings about whose numbers are right, instead of what to do next.</li>
           <li>Power BI reports that are slow and painful to work in.</li>
           <li>A polished dashboard that nobody actually opens.</li>
           <li>No one who can both build the data model and talk to the business.</li>
         </ul>
-        <p class="about__cta">…then let's <a href="#contact">grab a coffee and talk!</a></p>
-        <p>I'm a BI consultant based in Copenhagen, and I work on exactly these problems. I turn raw, messy data into clean, fast semantic models and dashboards that answer the questions the business really asks, and that people keep using after go-live.</p>
-        <p>My toolkit is Power BI, Data Modelling, DAX and SQL. I've also built a set of <a href="#claude-skills">Claude-powered tools</a> that find unused measures, review DAX and generate client-ready documentation, cutting a model review from hours to minutes.</p>
-      </div>
-
-      <div class="hero__actions reveal">
-        <a class="btn btn--primary btn--lg" href="#project">
-          <span>See my projects</span>
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <div class="cv-choice" role="group" aria-label="Download CV as PDF">
-          <span class="cv-choice__label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>CV</span>
-          <a href="CV-EN.pdf" download="Peter-Bekker-CV-EN.pdf" data-goatcounter-click="cv-en-top" data-goatcounter-title="CV"><span class="visually-hidden">Download CV in </span>English</a>
-          <a href="CV.pdf" download="Peter-Bekker-CV-DA.pdf" data-goatcounter-click="cv-da-top" data-goatcounter-title="CV"><span class="visually-hidden">Download CV in </span>Danish</a>
+        <div class="about__text">
+          <p>I work on exactly these problems. I turn raw, messy data into clean, fast semantic models and dashboards that answer the questions the business really asks, and that people keep using after go-live.</p>
+          <p>If you recognise one of them, <a href="#contact">let's grab a coffee and talk</a>.</p>
         </div>
-        <a class="btn btn--lg" href="#contact">Get in touch</a>
       </div>
+    </section>
 
-      <ul class="social-links reveal" aria-label="Profiles and e-mail">
-        <li>
-          <a class="social-link" href="https://github.com/Forza20" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-profile-top" data-goatcounter-title="GitHub profile">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-            <span>GitHub</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
+    <!-- MORE PROJECTS -->
+    <section class="section container" id="more" aria-labelledby="more-title">
+      <h2 class="section__title" id="more-title">More projects</h2>
+      <ul class="archive">
+        <li id="data-model">
+          <img src="assets/data-model-after.jpg" width="1280" height="602" loading="lazy" decoding="async" alt="">
+          <div>
+            <h3>The Nightmare Data Model</h3>
+            <p>A messy 23-sheet Excel export turned into six dimensions and six facts, with row-level security by region. Dataset by <a href="https://www.datawithbaraa.com/" target="_blank" rel="noopener noreferrer">Data with Baraa<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+            <p class="archive__links"><a href="https://github.com/Forza20/power-bi-data-modeling-project" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-power-bi-data-modeling-project" data-goatcounter-title="GitHub">PBIP source<span class="visually-hidden"> (opens in a new tab)</span></a> <a href="assets/project_datamodel.pbix" download>Download PBIX (370 KB)</a></p>
+          </div>
         </li>
-        <li>
-          <a class="social-link" href="https://www.linkedin.com/in/peter-bekker-4a25744/" data-goatcounter-click="linkedin-top" data-goatcounter-title="LinkedIn" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-            <span>LinkedIn</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
+        <li id="dashboard">
+          <img src="assets/adventureworks-dashboard.png" width="1368" height="770" loading="lazy" decoding="async" alt="">
+          <div>
+            <h3>AdventureWorks Sales Report</h3>
+            <p>A seven-page Power BI report with a what-if price parameter, field parameters and AI visuals. Built while following the <a href="https://mavenanalytics.io/" target="_blank" rel="noopener noreferrer">Maven Analytics<span class="visually-hidden"> (opens in a new tab)</span></a> course.</p>
+            <p class="archive__links"><a href="https://github.com/Forza20/power-bi-adventureworks-report" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-power-bi-adventureworks-report" data-goatcounter-title="GitHub">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://github.com/Forza20/power-bi-adventureworks-report/raw/main/adventureworks_report.pbix" data-goatcounter-click="github-power-bi-adventureworks-report-download" data-goatcounter-title="GitHub">Download PBIX (2.6 MB)</a></p>
+          </div>
         </li>
-        <li>
-          <a class="social-link js-email" href="#contact" data-user="Forza20" data-domain="hotmail.com">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>E-mail</span>
-          </a>
+        <li id="game">
+          <img src="assets/data-runner-poster.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
+          <div>
+            <h3>Data Runner</h3>
+            <p>A browser game where you only get past the obstacles by answering questions on SQL, data modelling and DAX.</p>
+            <p class="archive__links"><a href="https://forza20.github.io/data-runner/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="data-runner" data-goatcounter-title="Data Runner">Play the game<span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://github.com/Forza20/data-runner" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-data-runner" data-goatcounter-title="GitHub">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+          </div>
+        </li>
+        <li id="skill-usage-intro-video">
+          <img src="assets/skill-usage-poster.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="">
+          <div>
+            <h3>Skill Usage</h3>
+            <p>A desktop app that shows which Claude skills, plugins and connectors I actually use, so unused ones are easy to clean up.</p>
+            <p class="archive__links"><a href="assets/skill-usage-intro.mp4">Watch the video, 20 seconds, in Danish</a></p>
+          </div>
+        </li>
+        <li id="video">
+          <img src="assets/promo-poster.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="">
+          <div>
+            <h3>From raw data to value</h3>
+            <p>A short video on the star schema and the five steps to a strong model, animated in code with React and Remotion.</p>
+            <p class="archive__links"><a href="assets/promo.mp4">Watch the video, 10 seconds</a> <a href="https://github.com/Forza20/promo-video" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-promo-video" data-goatcounter-title="GitHub">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+          </div>
         </li>
       </ul>
-      </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="section container" id="experience" aria-labelledby="experience-title">
-      <h2 class="section__title reveal" id="experience-title">Experience</h2>
-      <ol class="timeline">
-        <li class="job reveal">
-          <p class="job__meta"><time datetime="2026-05">May 2026</time> – <time datetime="2026-07">Jul 2026</time></p>
-          <h3 class="job__title">Business Analytics Lead <span class="job__company">NTT DATA Business Solutions</span></h3>
-          <p class="job__desc">Helped clients turn business requirements into Power BI solutions. Main stack: DAX, Power BI and Azure DevOps.</p>
-        </li>
-        <li class="job reveal">
-          <p class="job__meta"><time datetime="2025-08">Aug 2025</time> – <time datetime="2026-01">Jan 2026</time></p>
-          <h3 class="job__title">Senior Consultant <span class="job__company">Enversion A/S</span></h3>
-          <p class="job__desc">Hired to help the Danish Health Data Authority (Sundhedsdatastyrelsen) build a Power BI dashboard, delivered as the public <a href="#dual-diagnosis">dual diagnosis report</a>.</p>
-        </li>
-        <li class="job reveal">
-          <p class="job__meta"><time datetime="2020-02">Feb 2020</time> – <time datetime="2025-07">Jul 2025</time></p>
-          <h3 class="job__title">Business Intelligence Analyst <span class="job__company">Saxo</span></h3>
-          <ul class="job__list">
-            <li>Started as the organisation's only BI resource, providing end-to-end Qlik Sense support and advice across all departments.</li>
-            <li>Analysed pricing strategies and customer behaviour, contributing to higher revenue and better margins.</li>
-            <li>Identified key churn drivers and analysed marketing campaigns with Qlik Sense and Google Analytics.</li>
-          </ul>
-        </li>
-        <li class="job reveal">
-          <p class="job__meta"><time datetime="2018-03">Mar 2018</time> – <time datetime="2020-01">Jan 2020</time></p>
-          <h3 class="job__title">Senior Digital Business Analyst <span class="job__company">YouSee</span></h3>
-          <ul class="job__list">
-            <li>Used Adobe Analytics to improve online self-service and reduce the number of customer calls.</li>
-            <li>Built Power BI reports that supported better customer journeys and higher customer satisfaction.</li>
-          </ul>
-        </li>
-        <li class="job reveal">
-          <p class="job__meta"><time datetime="2014-09">Sep 2014</time> – <time datetime="2018-03">Mar 2018</time></p>
-          <h3 class="job__title">Business Analyst <span class="job__company">Netdesign</span></h3>
-          <p class="job__desc">Helped external clients implement and use Speech Analytics to find patterns in customer interactions and make support workflows more efficient.</p>
-        </li>
-        <li class="job reveal">
-          <p class="job__meta">2008 – 2014</p>
-          <h3 class="job__title">Earlier roles</h3>
-          <p class="job__desc">Senior Analyst at Telenor, Process Manager at TDC, Process Manager and Process Consultant at YouSee, and Process Consultant at IMPAC.</p>
-        </li>
-      </ol>
-
-      <h3 class="subsection__title reveal">Education &amp; certifications</h3>
-      <ul class="edu-grid">
-        <li class="card reveal">
-          <p class="edu__name">MSc in Economics and Business Administration</p>
-          <p class="edu__meta">Management, Accounting &amp; Control · Copenhagen Business School · 2008</p>
-        </li>
-        <li class="card reveal">
-          <p class="edu__name">Data Science &amp; Big Data Analytics</p>
-          <p class="edu__meta">EMC Education · 2015</p>
-        </li>
-        <li class="card reveal">
-          <p class="edu__name">PRINCE2 Practitioner</p>
-          <p class="edu__meta">MetierWestergaard · 2013</p>
-        </li>
-        <li class="card reveal">
-          <p class="edu__name">PRINCE2 Foundation</p>
-          <p class="edu__meta">MetierWestergaard · 2012</p>
-        </li>
-      </ul>
-    </section>
-
-    <!-- PROJECT -->
-    <section class="section container" id="project" aria-labelledby="project-title">
-      <h2 class="section__title reveal" id="project-title">Projects</h2>
-      <article class="project reveal" id="dual-diagnosis">
-        <header class="project__header">
-          <h3 class="project__name">Integrated Dual Diagnosis Treatment</h3>
-          <p class="project__desc">A public Power BI report on integrated treatment for people with both a mental illness and a substance use problem. I built it as a Senior Consultant at Enversion A/S, hired to help the Danish Health Data Authority (Sundhedsdatastyrelsen) create the dashboard, and it is published on eSundhed.dk.</p>
-        </header>
-
-        <figure class="model-shot">
-          <a href="assets/dobbeltdiagnose-report.jpg" target="_blank" rel="noopener noreferrer">
-            <img src="assets/dobbeltdiagnose-report.jpg" width="1544" height="868" loading="lazy" decoding="async"
-                 alt="Front page of the report with previews of the three theme pages: Overview, Treatment and Diagnoses">
-          </a>
-          <figcaption>Front page with the three theme pages: overview, treatment and diagnoses.</figcaption>
-        </figure>
-
-        <h4 class="project__subhead">Report pages</h4>
-        <ul class="tags project__tags" aria-label="Report pages">
-          <li>Front page</li>
-          <li>Overview</li>
-          <li>Treatment</li>
-          <li>Diagnoses</li>
-        </ul>
-
-        <h4 class="project__subhead">Highlights</h4>
-        <ul class="tags project__tags" aria-label="Highlights">
-          <li>Public sector client</li>
-          <li>Geography, trend, sex and age</li>
-          <li>Small-number suppression</li>
-        </ul>
-
-        <div class="project__actions">
-          <a class="btn btn--primary" href="https://powerbi.esundhed.dk/Reports/powerbi/esundhed_aaben/emner/Behandling_og_pleje/Rusmiddelbehandling/A_BP_R_Dobbeltdiagnosebehandling?rs:embed=true" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Open live report</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
-        </div>
-        <p class="project__note">The report is in Danish and hosted by Sundhedsdatastyrelsen on eSundhed.dk.</p>
-      </article>
-
-      <article class="project reveal" id="pipeline-video">
-        <header class="project__header">
-          <h3 class="project__name">Pipeline explainer</h3>
-          <p class="project__desc">The pipeline-power-bi setup turns CSV files or Excel workbooks into a cleaned Power BI project (PBIP) in about 20 minutes. It builds a star schema and a dashboard, writes a data catalog, and runs checks that prove the numbers match the source. No database, no account and no setup command: open the folder in Claude Code and type /pipeline-power-bi.</p>
-        </header>
-        <div class="video__frame">
-          <video controls muted playsinline preload="metadata" width="1920" height="1080">
-            <source src="assets/pipeline-explainer.mp4#t=0.1" type="video/mp4">
-            <p>Your browser can't play this video. <a href="assets/pipeline-explainer.mp4">Download the video</a>.</p>
-          </video>
-        </div>
-      </article>
-
-      <article class="project reveal" id="gameplay-video">
-        <header class="project__header">
-          <h3 class="project__name">Gameplay</h3>
-          <p class="project__desc">A walkthrough of the Math Learning Analytics game for children aged 8–12. The player answers quick math questions, and every answer is stored as an event that the data pipeline later classifies by type of mistake.</p>
-        </header>
-        <div class="video__frame">
-          <video controls muted playsinline preload="metadata" width="1920" height="1080">
-            <source src="assets/gameplay.mp4#t=0.1" type="video/mp4">
-            <p>Your browser can't play this video. <a href="assets/gameplay.mp4">Download the video</a>.</p>
-          </video>
-        </div>
-      </article>
-
-      <article class="project reveal" id="skill-usage-intro-video">
-        <header class="project__header">
-          <h3 class="project__name">Skill usage intro</h3>
-          <p class="project__desc">A short intro to Skill Usage, a desktop app I built that shows which Claude skills, plugins and connectors I actually use, so unused ones are easy to spot and clean up.</p>
-        </header>
-        <div class="video__frame">
-          <video controls muted playsinline preload="metadata" width="1920" height="1080">
-            <source src="assets/skill-usage-intro.mp4#t=0.1" type="video/mp4">
-            <p>Your browser can't play this video. <a href="assets/skill-usage-intro.mp4">Download the video</a>.</p>
-          </video>
-        </div>
-      </article>
-
-      <article class="project reveal" id="claude-skills">
-        <header class="project__header">
-          <h3 class="project__name">Claude skills for Power BI</h3>
-          <p class="project__desc">Six Claude skills and setups I built for my own Power BI work. The skills are written in Danish and free to use under the MIT licence.</p>
-        </header>
-        <ul class="ai-skills">
-          <li class="card reveal">
-            <h3 class="card__title"><a href="https://github.com/Forza20/pipeline-data-warehouse" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-pipeline-data-warehouse" data-goatcounter-title="GitHub">pipeline-power-bi setup<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-            <p>Test bench that builds a medallion warehouse in Supabase and a PBIP report from a messy dataset, then scores the result against an answer key.</p>
-          </li>
-          <li class="card reveal">
-            <h3 class="card__title"><a href="https://github.com/Forza20/claude-powerbi-skills/tree/main/.claude/skills/pbip-catalog" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills-pbip-catalog" data-goatcounter-title="GitHub">pbip-catalog<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-            <p>Creates a data catalog (Excel), data lineage with Mermaid and a dbdiagram.io model for a PBIP project.</p>
-          </li>
-          <li class="card reveal">
-            <h3 class="card__title"><a href="https://github.com/Forza20/claude-powerbi-skills/tree/main/.claude/skills/pbip-layout" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills-pbip-layout" data-goatcounter-title="GitHub">pbip-layout<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-            <p>Applies a report template with colours, navigation and bookmarks to a PBIP project and binds it to your own measures.</p>
-          </li>
-          <li class="card reveal">
-            <h3 class="card__title"><a href="https://github.com/Forza20/claude-powerbi-skills/tree/main/skills/pbip-governance" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills-pbip-governance" data-goatcounter-title="GitHub">pbip-governance<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-            <p>Documents a PBIP project: data lineage, possible PII columns, RLS and an Azure DevOps wiki.</p>
-          </li>
-          <li class="card reveal">
-            <h3 class="card__title"><a href="https://github.com/Forza20/claude-powerbi-skills/tree/main/skills/measure-analysis-power-bi" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills-measure-analysis-power-bi" data-goatcounter-title="GitHub">measure-analysis-power-bi<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-            <p>Audits every DAX measure in a PBIP project, finds unused measures and anti-patterns, and writes a PDF report.</p>
-          </li>
-          <li class="card reveal">
-            <h3 class="card__title"><a href="https://github.com/Forza20/supabase-medallion-powerbi" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-supabase-medallion-powerbi" data-goatcounter-title="GitHub">supabase-medallion-powerbi<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-            <p>Builds a tested bronze, silver and gold warehouse in Supabase from CSV files and writes the Power BI project (PBIP/TMDL) on top.</p>
-          </li>
-        </ul>
-        <div class="project__actions">
-          <a class="btn" href="https://github.com/Forza20/claude-powerbi-skills" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-claude-powerbi-skills" data-goatcounter-title="GitHub">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>View all skills on GitHub</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
-        </div>
-      </article>
-
-      <article class="project reveal" id="data-model">
-        <header class="project__header">
-          <h3 class="project__name">The Nightmare Data Model</h3>
-          <p class="project__desc">A Power BI model built from a messy 23-sheet Excel export covering sales, inventory, campaigns, order processing and targets.</p>
-        </header>
-
-        <dl class="case">
-          <div class="case__step">
-            <dt>Challenge</dt>
-            <dd>Related data was scattered across 23 sheets, with test records and duplicate products. A report on top of it could look right while its totals were inflated.</dd>
-          </div>
-          <div class="case__step">
-            <dt>Approach</dt>
-            <dd>Split the data into six shared dimensions and six facts, each with a defined grain, and added a role that limits customer data by region.</dd>
-          </div>
-          <div class="case__step">
-            <dt>Result</dt>
-            <dd>A model where every fact is filtered through the same dimensions, so totals can be checked and relationships are easy to follow.</dd>
-          </div>
-        </dl>
-
-        <figure class="model-shot">
-          <a href="assets/data-model-after.jpg" target="_blank" rel="noopener noreferrer">
-            <img src="assets/data-model-after.jpg" width="1280" height="602" loading="lazy" decoding="async"
-                 alt="Power BI model view showing six dimension tables and six fact tables connected by one-to-many relationships">
-          </a>
-          <figcaption>Model view after restructuring: dimensions and facts kept separate.</figcaption>
-        </figure>
-
-        <ul class="tags project__tags" aria-label="Tools">
-          <li>Power BI</li>
-          <li>Power Query</li>
-          <li>DAX</li>
-          <li>TMDL / PBIP</li>
-          <li>Row-level security</li>
-        </ul>
-
-        <div class="project__actions">
-          <a class="btn btn--primary" href="assets/project_datamodel.pbix" download>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Download PBIX</span><span class="project__size">(370 KB)</span>
-          </a>
-          <a class="btn" href="https://github.com/Forza20/power-bi-data-modeling-project" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-power-bi-data-modeling-project" data-goatcounter-title="GitHub">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>View PBIP source on GitHub</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
-        </div>
-        <p class="project__note">Open the PBIX in <a href="https://www.microsoft.com/power-platform/products/power-bi/desktop" target="_blank" rel="noopener noreferrer">Power BI Desktop<span class="visually-hidden"> (opens in a new tab)</span></a> (free, Windows). Dataset and scenario by <a href="https://www.datawithbaraa.com/" target="_blank" rel="noopener noreferrer">Data with Baraa<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
-      </article>
-
-      <article class="project reveal" id="dashboard">
-        <header class="project__header">
-          <h3 class="project__name">AdventureWorks Sales Report</h3>
-          <p class="project__desc">An interactive Power BI report on sales for AdventureWorks, a fictional bike and outdoor-equipment company.</p>
-        </header>
-
-        <dl class="case">
-          <div class="case__step">
-            <dt>Challenge</dt>
-            <dd>Give managers a quick view of revenue, profit, orders and returns, and let them find what drives the numbers without asking an analyst.</dd>
-          </div>
-          <div class="case__step">
-            <dt>Approach</dt>
-            <dd>A star schema with DAX measures for targets and month-on-month change, a what-if price parameter, field parameters and AI visuals.</dd>
-          </div>
-          <div class="case__step">
-            <dt>Result</dt>
-            <dd>Readers go from headline KPIs to individual products, customers and regions, and can test how a price change affects profit.</dd>
-          </div>
-        </dl>
-
-        <figure class="model-shot">
-          <a href="assets/adventureworks-dashboard.png" target="_blank" rel="noopener noreferrer">
-            <img src="assets/adventureworks-dashboard.png" width="1368" height="770" loading="lazy" decoding="async"
-                 alt="Exec Dashboard page with revenue, orders, profit and return-rate KPIs, a revenue trend with forecast, orders by category and the top ten products">
-          </a>
-          <figcaption>Exec Dashboard: headline KPIs, revenue trend with forecast and top products.</figcaption>
-        </figure>
-
-        <h4 class="project__subhead">Report pages</h4>
-        <ul class="tags project__tags" aria-label="Report pages">
-          <li>Exec Dashboard</li>
-          <li>Product Detail</li>
-          <li>Customer Detail</li>
-          <li>Map</li>
-          <li>Decomposition Tree</li>
-          <li>Key Influencers</li>
-          <li>Q&amp;A</li>
-        </ul>
-
-        <h4 class="project__subhead">Techniques</h4>
-        <ul class="tags project__tags" aria-label="Techniques">
-          <li>Star schema</li>
-          <li>DAX</li>
-          <li>What-if parameter</li>
-          <li>Field parameters</li>
-          <li>Anomaly detection</li>
-        </ul>
-
-        <div class="project__actions">
-          <a class="btn btn--primary" href="https://github.com/Forza20/power-bi-adventureworks-report/raw/main/adventureworks_report.pbix" data-goatcounter-click="github-power-bi-adventureworks-report-download" data-goatcounter-title="GitHub">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Download PBIX</span><span class="project__size">(2.6 MB)</span>
-          </a>
-          <a class="btn" href="https://github.com/Forza20/power-bi-adventureworks-report" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-power-bi-adventureworks-report" data-goatcounter-title="GitHub">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>View on GitHub</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
-        </div>
-        <p class="project__note">Open the PBIX in <a href="https://www.microsoft.com/power-platform/products/power-bi/desktop" target="_blank" rel="noopener noreferrer">Power BI Desktop<span class="visually-hidden"> (opens in a new tab)</span></a> (free, Windows). Built while following the Power BI course from <a href="https://mavenanalytics.io/" target="_blank" rel="noopener noreferrer">Maven Analytics<span class="visually-hidden"> (opens in a new tab)</span></a>, using Microsoft's AdventureWorks sample data.</p>
-      </article>
-
-      <article class="project reveal">
-        <header class="project__header">
-          <h3 class="project__name">Data Runner</h3>
-          <p class="project__desc">A browser game where you run through obstacles and can only get past them by answering multiple choice questions on SQL, Power BI data modelling and DAX.</p>
-        </header>
-
-        <div class="game" id="game" data-src="https://forza20.github.io/data-runner/">
-          <div class="game__frame">
-            <img class="game__poster" src="assets/data-runner-poster.jpg" alt="" width="960" height="600" loading="lazy" decoding="async">
-            <div class="game__loading" role="status">
-              <span class="spinner" aria-hidden="true"></span>
-              <span>Loading game…</span>
-            </div>
-            <div class="game__fallback" hidden>
-              <p class="game__fallback-title">The game couldn't load here</p>
-              <p>Play Data Runner in its own tab instead. It works on desktop and mobile.</p>
-              <a class="btn btn--primary btn--lg" href="https://forza20.github.io/data-runner/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="data-runner-fallback" data-goatcounter-title="Data Runner">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg>
-                <span>Play Data Runner</span><span class="visually-hidden"> (opens in a new tab)</span>
-              </a>
-            </div>
-            <iframe
-              title="Data Runner – SQL, data modelling and DAX quiz game"
-              loading="lazy"
-              allow="fullscreen"
-              allowfullscreen
-              referrerpolicy="no-referrer"></iframe>
-            <noscript>
-              <p class="game__noscript">JavaScript is needed to embed the game. <a href="https://forza20.github.io/data-runner/" data-goatcounter-click="data-runner-noscript" data-goatcounter-title="Data Runner">Play Data Runner directly</a>.</p>
-            </noscript>
-          </div>
-        </div>
-
-        <div class="project__actions">
-          <button class="btn btn--primary" type="button" id="fullscreen-btn">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Open in full screen</span>
-          </button>
-          <a class="btn" href="https://github.com/Forza20/data-runner" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-data-runner" data-goatcounter-title="GitHub">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>View code on GitHub</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
-        </div>
-        <p class="project__note">Trouble with the embed? <a href="https://forza20.github.io/data-runner/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="data-runner-note" data-goatcounter-title="Data Runner">Open the game directly<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
-      </article>
-    </section>
-
-    <!-- VIDEO -->
-    <section class="section container" id="video" aria-labelledby="video-title">
-      <h2 class="section__title reveal" id="video-title">Video</h2>
-      <article class="project reveal">
-        <header class="project__header">
-          <h3 class="project__name">From raw data to value</h3>
-          <p class="project__desc">A 10-second video about data modelling in Power BI: the star schema, and the five steps to a strong model. Animated entirely in code with React and Remotion, with no video editor involved.</p>
-        </header>
-        <div class="video__frame">
-          <video controls muted playsinline preload="metadata" poster="assets/promo-poster.jpg" width="1920" height="1080">
-            <source src="assets/promo.mp4" type="video/mp4">
-            <p>Your browser can't play this video. <a href="assets/promo.mp4">Download the video</a>.</p>
-          </video>
-        </div>
-
-        <div class="project__actions">
-          <a class="btn" href="https://github.com/Forza20/promo-video" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-promo-video" data-goatcounter-title="GitHub">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>View code on GitHub</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
-        </div>
-      </article>
     </section>
 
     <!-- CONTACT -->
     <section class="section container" id="contact" aria-labelledby="contact-title">
-      <h2 class="section__title reveal" id="contact-title">Contact</h2>
-      <div class="contact reveal">
-        <h3 class="contact__heading">Let's talk data</h3>
-        <p class="contact__text">Working on a Power BI model, a reporting setup or a data story that needs a clearer structure? Send me an e-mail, give me a call or reach out on LinkedIn.</p>
-
-        <p class="contact__address js-email-text" hidden></p>
-        <p class="contact__phone">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.5 4-2 1.3a11 11 0 0 0 6.5 6.5l1.3-2 4 1.5v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-          <a href="tel:+4530300823" data-goatcounter-click="phone-contact" data-goatcounter-title="Phone"><span class="visually-hidden">Call </span>+45 30 300 823</a>
-        </p>
-        <noscript><p class="contact__text">Turn on JavaScript to see my e-mail address, or message me on LinkedIn.</p></noscript>
-
-        <div class="contact__actions">
-          <a class="btn btn--primary btn--lg js-email" href="#contact" data-user="Forza20" data-domain="hotmail.com" hidden>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Send an e-mail</span>
-          </a>
-          <button class="btn btn--lg" type="button" id="copy-email" hidden>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15V6a2 2 0 0 1 2-2h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            <span class="js-copy-label">Copy e-mail</span>
-          </button>
-          <a class="btn btn--lg" href="https://www.linkedin.com/in/peter-bekker-4a25744/" data-goatcounter-click="linkedin-contact" data-goatcounter-title="LinkedIn" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-            <span>LinkedIn</span><span class="visually-hidden"> (opens in a new tab)</span>
-          </a>
-          <div class="cv-choice" role="group" aria-label="Download CV as PDF">
-            <span class="cv-choice__label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>CV</span>
-            <a href="CV-EN.pdf" download="Peter-Bekker-CV-EN.pdf" data-goatcounter-click="cv-en-contact" data-goatcounter-title="CV"><span class="visually-hidden">Download CV in </span>English</a>
-            <a href="CV.pdf" download="Peter-Bekker-CV-DA.pdf" data-goatcounter-click="cv-da-contact" data-goatcounter-title="CV"><span class="visually-hidden">Download CV in </span>Danish</a>
-          </div>
-        </div>
-        <p class="contact__status" id="copy-status" role="status" aria-live="polite"></p>
+      <h2 class="section__title" id="contact-title">Let's talk data</h2>
+      <p class="contact__text">Hiring for a BI role, or working on a Power BI model that needs a clearer structure? Send me an e-mail, give me a call or reach out on LinkedIn.</p>
+      <p class="contact__address js-email-text" hidden></p>
+      <p class="contact__phone"><a href="tel:+4530300823" data-goatcounter-click="phone-contact" data-goatcounter-title="Phone"><span class="visually-hidden">Call </span>+45 30 300 823</a></p>
+      <noscript><p class="contact__text">Turn on JavaScript to see my e-mail address, or message me on LinkedIn.</p></noscript>
+      <div class="contact__actions">
+        <a class="btn btn--primary js-email" href="#contact" data-user="Forza20" data-domain="hotmail.com" hidden><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Send an e-mail</span></a>
+        <button class="btn" type="button" id="copy-email" hidden><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span class="js-copy-label">Copy e-mail</span></button>
+        <a class="btn" href="https://www.linkedin.com/in/peter-bekker-4a25744/" data-goatcounter-click="linkedin-contact" data-goatcounter-title="LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn" href="https://github.com/Forza20" data-goatcounter-click="github-profile-contact" data-goatcounter-title="GitHub profile" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
+      <p class="contact__status" id="copy-status" role="status" aria-live="polite"></p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <section class="container visitors" id="visitors" aria-labelledby="visitors-title" hidden>
-      <h2 class="visitors__title" id="visitors-title">Who visits this site</h2>
-      <p class="visitors__note">Share of visitors over the last 12 months, via <a href="https://www.goatcounter.com/" target="_blank" rel="noopener noreferrer">GoatCounter<span class="visually-hidden"> (opens in a new tab)</span></a>. No cookies.</p>
-      <div class="visitors__grid">
-        <div class="visitors__group"><h3>Systems</h3><ul data-stat="systems"></ul></div>
-        <div class="visitors__group"><h3>Locations</h3><ul data-stat="locations"></ul></div>
-        <div class="visitors__group"><h3>Screen sizes</h3><ul data-stat="sizes"></ul></div>
-      </div>
-      <p class="visitors__empty" hidden>Not enough visitors yet to show a meaningful split. Check back later.</p>
-    </section>
-
-    <div class="container footer__inner">
-      <ul class="footer__links" aria-label="Contact">
-        <li><a class="js-email" href="#contact" data-user="Forza20" data-domain="hotmail.com">E-mail</a></li>
-        <li><a href="https://github.com/Forza20" target="_blank" rel="noopener noreferrer" data-goatcounter-click="github-profile-footer" data-goatcounter-title="GitHub profile">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
-        <li><a href="https://www.linkedin.com/in/peter-bekker-4a25744/" data-goatcounter-click="linkedin-footer" data-goatcounter-title="LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
-      </ul>
-      <p class="footer__copy">&copy; <span id="year">2026</span> Peter Bekker</p>
-    </div>
+    <p class="container">&copy; <span id="year">2026</span> Peter Bekker</p>
   </footer>
 
   <script src="script.js" defer></script>
