@@ -109,8 +109,10 @@ a:hover { color: var(--accent-strong); }
 }
 .nav__links { display: flex; gap: 0.25rem; }
 .nav__links a {
-  display: block;
-  padding: 0.4rem 0.7rem;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.7rem;
   color: var(--text-muted);
   text-decoration: none;
   font-size: 0.925rem;
@@ -118,10 +120,12 @@ a:hover { color: var(--accent-strong); }
   transition: color 0.15s ease, background-color 0.15s ease;
 }
 .nav__links a:hover { color: var(--text); background: var(--surface-2); }
+/* Set in script.js for the section on screen */
+.nav__links a[aria-current] { color: var(--accent); }
 /* All links have to fit next to the brand on small phones */
 @media (max-width: 520px) {
   .nav__links { gap: 0; }
-  .nav__links a { padding: 0.4rem 0.4rem; font-size: 0.85rem; }
+  .nav__links a { padding: 0 0.4rem; font-size: 0.85rem; }
 }
 /* Smallest phones: drop the "PB" brand so all links fit */
 @media (max-width: 380px) {
@@ -129,7 +133,7 @@ a:hover { color: var(--accent-strong); }
   .nav { justify-content: center; }
 }
 @media (max-width: 360px) {
-  .nav__links a { padding: 0.4rem 0.3rem; font-size: 0.8rem; }
+  .nav__links a { padding: 0 0.3rem; font-size: 0.8rem; }
 }
 
 /* ==========================================================================
@@ -181,13 +185,13 @@ a:hover { color: var(--accent-strong); }
 .cv-choice {
   display: inline-flex;
   align-items: stretch;
-  min-height: 50px;
+  min-height: 46px;
   border: 1px solid var(--border-strong);
   border-radius: 6px;
   background: var(--surface);
   overflow: hidden;
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: 0.95rem;
+  font-weight: 500;
 }
 .cv-choice__label {
   display: flex;
@@ -264,12 +268,17 @@ a:hover { color: var(--accent-strong); }
   padding: 0.45rem 0.75rem;
   font-size: 0.9rem;
   font-weight: 600;
-  letter-spacing: 0;
+  line-height: 1.15;
   background: var(--surface-2);
   border-bottom: 1px solid var(--border-strong);
 }
 .dim ul { padding: 0.45rem 0.75rem 0.6rem; }
 .dim li { padding-block: 0.1rem; color: var(--text-muted); }
+/* Easier to tap on phones */
+@media (max-width: 719px) {
+  .dim a { display: flex; align-items: center; min-height: 36px; }
+  .toolset a { padding-block: 0.6rem; }
+}
 
 @media (min-width: 960px) {
   .hero { grid-template-columns: minmax(0, 1fr) 520px; align-items: center; gap: 3rem; }
@@ -292,13 +301,13 @@ a:hover { color: var(--accent-strong); }
   border-top: 1px solid var(--border);
   scroll-margin-top: 60px;
 }
-.section__title { font-size: clamp(1.75rem, 4.5vw, 2.4rem); font-weight: 700; margin-bottom: 2rem; }
+.section__title { font-size: clamp(1.75rem, 4.5vw, 2.4rem); font-weight: 700; margin-bottom: 2rem; text-wrap: balance; }
 
 /* Case studies */
 .case { scroll-margin-top: 84px; }
 .case + .case { margin-top: clamp(4rem, 10vw, 6.5rem); }
 .case__head { max-width: 44rem; margin-bottom: 1.5rem; }
-.case__name { font-size: clamp(1.3rem, 3.4vw, 1.65rem); font-weight: 600; }
+.case__name { font-size: clamp(1.3rem, 3.4vw, 1.65rem); font-weight: 600; text-wrap: balance; }
 .case__context { margin-top: 0.5rem; color: var(--text-muted); }
 .case__story { display: grid; gap: 1.25rem; margin: 1.75rem 0 0; }
 .case__story dt { font-weight: 600; color: var(--accent); }
@@ -368,7 +377,9 @@ a:hover { color: var(--accent-strong); }
 /* More projects */
 .archive li { display: grid; gap: 1rem 2rem; padding-block: 1.5rem; border-top: 1px solid var(--border); scroll-margin-top: 60px; }
 .archive li:first-child { border-top: 0; padding-top: 0; }
+.archive__thumb { display: block; }
 .archive img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; border: 1px solid var(--border); }
+.archive__thumb:hover img { border-color: var(--accent); }
 .archive h3 { font-size: 1.15rem; font-weight: 600; }
 .archive p { margin-top: 0.4rem; max-width: 42rem; color: var(--text-muted); }
 .archive__links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
