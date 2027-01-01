@@ -1,3 +1,9 @@
 
 # Local reference examples (public repo)
 references/
+
+# Local design tooling (Impeccable), never published
+.claude/
+.impeccable/
+/PRODUCT.md
+/DESIGN.md
