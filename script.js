@@ -86,6 +86,23 @@
   var header = document.querySelector(".site-header");
   function onScroll() {
     header.classList.toggle("is-scrolled", window.scrollY > 8);
+    markCurrentSection();
+  }
+
+  /* ------------------------------------------------------------------
+     Menu: mark the section on screen. "More projects" counts as Work.
+     ------------------------------------------------------------------ */
+  function markCurrentSection() {
+    var atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    var current = "";
+    document.querySelectorAll("main > .section").forEach(function (section) {
+      if (atBottom || section.getBoundingClientRect().top <= window.innerHeight * 0.4) current = section.id;
+    });
+    if (current === "more") current = "project";
+    document.querySelectorAll(".nav__links a").forEach(function (link) {
+      if (link.hash === "#" + current) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
